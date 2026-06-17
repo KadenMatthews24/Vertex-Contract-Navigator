@@ -1,0 +1,22 @@
+# Local/private contract content
+data/contracts.js
+*.pdf
+*.docx
+*.xlsx
+
+# Generated screenshots and design exports
+tab-screenshots/
+design-options/*.png
+
+# Local development files
+node_modules/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Logs and caches
+*.log
+.cache/
+dist/
+build/

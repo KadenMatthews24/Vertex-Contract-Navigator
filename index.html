@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vertex Contract Navigator</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Main navigation">
+        <div class="logo-card">
+          <img src="assets/vertex.jpg" alt="Vertex Education">
+        </div>
+
+        <nav id="tabNav" class="tab-nav"></nav>
+
+        <div class="user-card">
+          <strong>Procurement</strong>
+          <span>Contract Navigator</span>
+        </div>
+      </aside>
+
+      <div class="app-main">
+        <header class="topbar">
+          <div id="breadcrumb" class="breadcrumb">Procurement / Ask Navigator</div>
+          <label class="global-search">
+            <span class="sr-only">Global search</span>
+            <input id="globalSearch" type="search" placeholder="Search anything: vendors, dates, scope, terms, attachments">
+          </label>
+          <div class="top-status">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>CLM Sync Ready</span>
+          </div>
+          <button class="ai-button" type="button">AI Summary</button>
+        </header>
+
+        <main id="viewRoot" class="view-root" aria-live="polite"></main>
+      </div>
+    </div>
+
+    <script src="data/contracts.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
